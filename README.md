@@ -98,6 +98,3 @@ Contributions welcome — open a PR or raise an issue describing your change.
 
 ---
 
-## 📜 License
-
-No license specified. Add a `LICENSE` file if you want to publish under an open-source license.
